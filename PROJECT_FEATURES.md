@@ -8,3 +8,6 @@ Admin can log in with valid credentials so that he can access the admin panel se
 
 ## T3: Counsellor Log in
 Counsellor can login with valid credentials to open the counsellor dashboard.
+
+## T4: Analyst Log in
+Analyst will log in with valid credentials so that he can access the analytics dashboard securely.

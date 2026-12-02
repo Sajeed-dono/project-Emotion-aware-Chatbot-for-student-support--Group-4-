@@ -5,3 +5,5 @@
 - T2: added Admin Log in
 
 - T3: added Counsellor Log in
+
+- T4: added Analyst Log in
