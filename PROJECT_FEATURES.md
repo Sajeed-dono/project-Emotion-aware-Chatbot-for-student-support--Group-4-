@@ -11,3 +11,6 @@ Counsellor can login with valid credentials to open the counsellor dashboard.
 
 ## T4: Analyst Log in
 Analyst will log in with valid credentials so that he can access the analytics dashboard securely.
+
+## T5: Admin Create user accounts
+Admin will create user accounts for students, counsellors, and analysts so that only authorized people can use the system.
