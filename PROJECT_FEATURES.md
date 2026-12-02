@@ -5,3 +5,6 @@ Student can Register and log in with valid credentials so that student can use t
 
 ## T2: Admin Log in
 Admin can log in with valid credentials so that he can access the admin panel securely.
+
+## T3: Counsellor Log in
+Counsellor can login with valid credentials to open the counsellor dashboard.
