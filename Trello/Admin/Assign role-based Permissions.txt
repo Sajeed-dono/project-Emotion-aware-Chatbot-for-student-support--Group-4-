@@ -1,0 +1,1 @@
+Admin can assign role-based access permissions so that each user can access only what they need

@@ -1,0 +1,1 @@
+Counsellor will be notified  when the chatbot escalates a case so that counsellor can respond to students in distress quickly

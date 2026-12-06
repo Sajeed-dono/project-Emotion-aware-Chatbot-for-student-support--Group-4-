@@ -1,0 +1,1 @@
+Admin can edit or deactivate user accounts so that the user list stays accurate and secure

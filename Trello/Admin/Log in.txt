@@ -1,0 +1,1 @@
+Admin can log in with valid credentials so that he can access the admin panel securely.

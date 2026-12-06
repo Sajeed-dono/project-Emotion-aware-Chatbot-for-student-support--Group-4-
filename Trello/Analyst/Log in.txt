@@ -1,0 +1,1 @@
+Analyst will log in with valid credentials so that he can access the analytics dashboard securely

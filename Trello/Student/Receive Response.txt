@@ -1,0 +1,1 @@
+Students can receive responses that match the emotion detected in their message so that they feel understood and supported.

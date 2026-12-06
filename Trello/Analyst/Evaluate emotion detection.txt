@@ -1,0 +1,1 @@
+Analyst will evaluate the accuracy of the chatbot’s emotion detection so that he can find where it missclassifies emotions

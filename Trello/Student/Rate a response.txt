@@ -1,0 +1,1 @@
+Students can rate how helpful a response was so that the chatbot can improve it's answers.

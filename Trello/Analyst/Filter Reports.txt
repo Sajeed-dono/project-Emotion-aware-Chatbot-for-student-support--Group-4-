@@ -1,0 +1,1 @@
+Analyst will filter reports by date range and emotion type so that he can focus on specific periods or emotions

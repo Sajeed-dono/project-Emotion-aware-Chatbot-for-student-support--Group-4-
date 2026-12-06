@@ -1,0 +1,1 @@
+Admin will manage consent records and data retention settings so that the system complies with data protection requirements

@@ -1,0 +1,1 @@
+Admin will create user accounts for students, counsellors, and analysts so that only authorized people can use the system.
